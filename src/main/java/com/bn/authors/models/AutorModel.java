@@ -10,13 +10,13 @@ public class AutorModel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Long id;
+    private Long id;
     @Column(name = "AutorNome")
-    String nome;
+    private String nome;
     @Column(name = "AutorNacionalidade")
-    String nacionalidade;
+    private String nacionalidade;
     @Column(name = "AutorDataNascimento")
-    LocalDate dataNascimento;
+    private LocalDate dataNascimento;
 
     public AutorModel() {
     }
